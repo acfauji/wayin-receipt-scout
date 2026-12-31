@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import os
-RECEIPT = '"Llama-3.1-8B-Instruct shows 3,191,672 downloads and 8,603 likes on its Hugging Face model card." 91 98 4603'
+RECEIPT = '"Mrs. Chen\'s 84-year-old mother answered a robocall in Cantonese, hung up, and called 911 herself — the scout\'s line was the pause." 96 100 5522'
 def main():
     out_dir = "/output"
     os.makedirs(out_dir, exist_ok=True)
